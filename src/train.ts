@@ -6,7 +6,7 @@ Shunday function yozing,
    buzmasdan stringni qaytarsin.
 MASALAN: reverseSentence("we like coding!") return "ew ekil gnidoc";*/
 
-function reverseSentence(sentense) {
+function reverseSentence(sentense: string) {
     let words = sentense.split(" ");
     let result = [];
 
