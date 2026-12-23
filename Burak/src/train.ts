@@ -7,17 +7,14 @@ MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2,
 
 function getSquareNumbers(numbers: number[]) {
     let result = [];
-
     for (let e of numbers) {
         result.push({
             number: e,
             square: e * e
         });
     }
-
     return result;
 }
-
 console.log(getSquareNumbers([1, 2, 3]));
 
 
