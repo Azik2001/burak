@@ -9,6 +9,13 @@ css => SNAKE
 
 */
 
+/**
+ Traditional Api
+ Rest Api
+ GraphQL Api
+ ...
+ */
+
 
 
 /*TASK N:
