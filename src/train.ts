@@ -1,3 +1,19 @@
+/*TASK P:
+
+Parametr sifatida yagona object qabul qiladigan function yozing.
+Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
+
+MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]*/
+
+function objectToArray(obj: object): any[][] {
+    return Object.entries(obj);
+}
+
+console.log(objectToArray({ a: 10, b: 20 }));
+
+
+
+
 /*TASK O:
 
 Shunday function yozing va u har xil qiymatlardan iborat array qabul qilsin.
@@ -9,7 +25,7 @@ Yuqoridagi misolda array tarkibida faqatgina ikkita yagona son mavjud bular 10 h
 Qolganlari nested bo'lib yoki type'lari number emas.*/
 
 
-function calculateSumOfNumbers(arr: any[]) {
+/*function calculateSumOfNumbers(arr: any[]) {
     let sum = 0;
 
     for (let value of arr) {
@@ -21,7 +37,7 @@ function calculateSumOfNumbers(arr: any[]) {
     return sum;
 }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]));*/
 
 
 
